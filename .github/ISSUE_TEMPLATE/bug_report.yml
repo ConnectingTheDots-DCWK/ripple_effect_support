@@ -54,6 +54,7 @@ body:
       options:
         - Linux (deb)
         - Linux (rpm)
+        - Linux (Flathub)
         - Linux (built from source)
         - Windows (exe)
         - Windows (Microsoft Store)
