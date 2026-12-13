@@ -15,6 +15,12 @@
 blank_issues_enabled: true
 
 contact_links:
+  # From the org default (ConnectingTheDots-DCWK/.github), which this local
+  # directory otherwise replaces as a whole.
+  - name: Security vulnerability
+    url: https://github.com/ConnectingTheDots-DCWK/.github/security/policy
+    about: Report privately through a GitHub security advisory, never in a public issue. See the security policy.
+
   - name: Ask a question, or show what you made
     url: https://github.com/ConnectingTheDots-DCWK/ripple_effect_support/discussions
     about: Usage, ideas, and anything that is not yet a bug.
